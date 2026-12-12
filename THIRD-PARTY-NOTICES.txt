@@ -14,7 +14,7 @@ https://3rdpartysource.microsoft.com.
 
 COMPONENTS
 
-1. .NET runtime (Microsoft.NETCore.App) 10.0.15
+1. .NET runtime (Microsoft.NETCore.App) 10.0.16
    Copyright (c) .NET Foundation and Contributors. MIT License.
    Files: dotnet-LICENSE.txt, dotnet-THIRD-PARTY-NOTICES.txt
 

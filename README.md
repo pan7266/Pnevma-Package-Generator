@@ -12,16 +12,16 @@ own layers. Put a logo or a repeating pattern on the lid, and see how many boxes
 
 **[Latest release](https://github.com/pan7266/Pnevma-Package-Generator/releases/latest)**
 
-Version 0.5.1 shows how many boxes one board gives without a number of boxes (one sheet, or a lid sheet plus a base
-sheet), and **Pair LightBurn** now sits next to **Settings**. With 0.5.0, **Settings → Updates → Update now** installs
-it; with an older version, download it once and later versions install from inside the app. Version 0.5.0 brought
-nesting by shape, the whole sheet to LightBurn, updates from inside the app and license agreement 1.2.
+Version 0.5.2 looks and works like Pnevma Art Library: your logos and materials in a pane on the left, the whole box size
+in one field, the colours you choose under **View**, and a new **Settings** window. It looks for updates only when you ask.
+With 0.5.0 or 0.5.1, **Settings → Updates → Update now** installs it; with an older version, download it once and later
+versions install from inside the app.
 
 ## Install
 
 **The single exe (simplest)**
 
-1. Download `Pnevma-Package-Manager-0.5.1-win-x64.exe` from the release.
+1. Download `Pnevma-Package-Manager-0.5.2-win-x64.exe` from the release.
 2. Move it to a folder you keep, such as `Documents`, and run it. The first start takes a little longer, because it
    unpacks itself.
 3. The app is not code-signed yet, so Windows may say **"Windows protected your PC"**. Click **More info**, then
@@ -29,7 +29,7 @@ nesting by shape, the whole sheet to LightBurn, updates from inside the app and 
 
 **Or the zip**
 
-1. Download `Pnevma-Package-Manager-0.5.1-win-x64.zip`, right-click it, choose **Extract All…**, and pick a folder you
+1. Download `Pnevma-Package-Manager-0.5.2-win-x64.zip`, right-click it, choose **Extract All…**, and pick a folder you
    keep. Don't run the app from inside the zip.
 2. Open the `Pnevma Package Manager` folder and run `Pnevma.PackageGenerator.exe`.
 
@@ -37,11 +37,11 @@ There is nothing else to install: the app brings its own .NET and Windows App SD
 
 ## Updates
 
-From 0.5.0 on, the app looks for a newer version on this page when it starts (at most once a day) and when you click
-**Settings → Updates → Check for updates**. **Update now** downloads the new version, checks it against the release's
-`SHA256SUMS.txt`, puts it in place of your copy (the same exe, or the same folder) and restarts. Your boxes, logos,
-settings and licence stay as they are. The automatic check can be turned off in the same place. A copy in a folder
-that needs an administrator, such as Program Files, can't update itself; download the new version here instead.
+Click **Settings → Updates → Check for updates** to look for a newer version on this page. **Update now** downloads it,
+checks it against the release's `SHA256SUMS.txt`, puts it in place of your copy (the same exe, or the same folder) and
+restarts. Your boxes, logos, settings and licence stay as they are. The app doesn't look for updates by itself; only
+0.5.0 and 0.5.1 also do when they start. A copy in a folder that needs an administrator, such as Program Files, can't
+update itself; download the new version here instead.
 
 ## First start: accept the agreement, sign in and get a licence
 
@@ -64,14 +64,14 @@ Good to know:
 
 Paid licences are sold under the [Order Terms](ORDER-TERMS.txt), in English and Greek: how to order, prices and
 payment, delivery, no automatic renewal, and the 14-day right of withdrawal for consumers, with a model withdrawal
-form. In the app, **Settings → License and account → Order terms** opens them too.
+form. In the app, **Settings → License → Order terms** opens them too.
 
 ## Check the download (optional)
 
 Compare the file's fingerprint with `SHA256SUMS.txt` in the release. In PowerShell, in the folder with the download:
 
 ```powershell
-Get-FileHash .\Pnevma-Package-Manager-0.5.1-win-x64.exe -Algorithm SHA256
+Get-FileHash .\Pnevma-Package-Manager-0.5.2-win-x64.exe -Algorithm SHA256
 ```
 
 ## Support
@@ -94,7 +94,7 @@ see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 Το **Pnevma Package Manager** σχεδιάζει κουτιά με καπάκι και τα στέλνει κατευθείαν στο LightBurn, σε πραγματικό
 μέγεθος και σε έτοιμα layers.
 
-1. Κατεβάστε το `Pnevma-Package-Manager-0.5.1-win-x64.exe` από την
+1. Κατεβάστε το `Pnevma-Package-Manager-0.5.2-win-x64.exe` από την
    **[τελευταία έκδοση](https://github.com/pan7266/Pnevma-Package-Generator/releases/latest)**, μετακινήστε το σε έναν
    φάκελο που κρατάτε και ανοίξτε το. Η πρώτη εκκίνηση αργεί λίγο. (Υπάρχει και zip: δεξί κλικ → **Εξαγωγή όλων…** και
    ανοίξτε το `Pnevma.PackageGenerator.exe` από τον φάκελο.)
@@ -105,12 +105,13 @@ see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 4. Η επόμενη οθόνη είναι στα αγγλικά. Πατήστε **Continue with email** (ή **Create an account** την πρώτη φορά) και
    συνδεθείτε στον browser.
 5. Αν δεν έχετε ακόμη άδεια, στείλτε μας το μήνυμα από το **Contact us**. Περιέχει ήδη τον κωδικό του υπολογιστή σας.
-6. Όταν σας ενημερώσουμε, πατήστε **Try again**. Μετά, από **Settings → Language / Γλώσσα** επιλέξτε Ελληνικά.
+6. Όταν σας ενημερώσουμε, πατήστε **Try again**. Μετά, από **Settings → Language** επιλέξτε Ελληνικά.
 
-Από την έκδοση 0.5.0 η εφαρμογή ενημερώνεται μόνη της: **Ρυθμίσεις → Ενημερώσεις → Ενημέρωση τώρα**. Με παλαιότερη
-έκδοση, κατεβάστε την τελευταία μία φορά· οι επόμενες εγκαθίστανται μέσα από την εφαρμογή, χωρίς να χαθούν κουτιά,
-λογότυπα, ρυθμίσεις ή η άδεια. Στην 0.5.1, αφήστε κενό το **Κουτιά** στο Φύλλο υλικού για να δείτε πόσα κουτιά βγάζει
-ένα φύλλο, ή ένα φύλλο καπακιών και ένα φύλλο βάσεων.
+Για νεότερη έκδοση: **Ρυθμίσεις → Ενημερώσεις → Έλεγχος για ενημερώσεις** και μετά **Ενημέρωση τώρα**. Δεν χάνονται
+κουτιά, λογότυπα, ρυθμίσεις ή η άδεια. Με έκδοση παλαιότερη από την 0.5.0, κατεβάστε την τελευταία μία φορά· οι επόμενες
+εγκαθίστανται μέσα από την εφαρμογή. Η 0.5.2 μοιάζει και δουλεύει όπως το Pnevma Art Library: λογότυπα και υλικά στα
+αριστερά, όλο το μέγεθος του κουτιού σε ένα πεδίο, χρώματα από την **Προβολή** και νέες **Ρυθμίσεις**. Ελέγχει για
+ενημερώσεις μόνο όταν το ζητήσετε.
 
 Μία άδεια = ένας υπολογιστής. Οι όροι χρήσης και η ενημέρωση για τα προσωπικά δεδομένα βρίσκονται στο
 [LICENSE.txt](LICENSE.txt) και οι όροι αγοράς στο [ORDER-TERMS.txt](ORDER-TERMS.txt). Πνευματικού Αναστασία (Pnevma),
