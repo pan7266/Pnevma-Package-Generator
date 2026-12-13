@@ -12,36 +12,43 @@ own layers. Put a logo or a repeating pattern on the lid, and see how many boxes
 
 **[Latest release](https://github.com/pan7266/Pnevma-Package-Generator/releases/latest)**
 
-Version 0.5.2 looks and works like Pnevma Art Library: your logos and materials in a pane on the left, the whole box size
-in one field, the colours you choose under **View**, and a new **Settings** window. It looks for updates only when you ask.
-With 0.5.0 or 0.5.1, **Settings → Updates → Update now** installs it; with an older version, download it once and later
-versions install from inside the app.
+Version 0.5.3 comes with an installer, **Import/Export** (the box as SVG, AI or DXF, Illustrator files as logos, and a backup of
+your sheets, logos and settings) and simpler Settings. With 0.5.0 or later, **Settings → Updates → Update now** installs it;
+with an older version, download Setup once and later versions install from inside the app.
 
 ## Install
 
-**The single exe (simplest)**
+**Setup (simplest)**
 
-1. Download `Pnevma-Package-Manager-0.5.2-win-x64.exe` from the release.
+1. Download `Pnevma-Package-Manager-Setup-0.5.3.exe` from the release and open it.
+2. The app is not code-signed yet, so Windows may say **"Windows protected your PC"**. Click **More info**, then
+   **Run anyway**. Windows then asks for an administrator's approval and names an unknown publisher.
+3. Choose English or Greek, accept the agreement and click **Install**. The app is in the Start menu afterwards.
+
+To remove it: **Windows Settings → Apps → Pnevma Package Manager → Uninstall**. Your settings, logos and licence stay.
+
+**Or without installing: the single exe**
+
+1. Download `Pnevma-Package-Manager-0.5.3-win-x64.exe`.
 2. Move it to a folder you keep, such as `Documents`, and run it. The first start takes a little longer, because it
    unpacks itself.
-3. The app is not code-signed yet, so Windows may say **"Windows protected your PC"**. Click **More info**, then
-   **Run anyway**.
 
 **Or the zip**
 
-1. Download `Pnevma-Package-Manager-0.5.2-win-x64.zip`, right-click it, choose **Extract All…**, and pick a folder you
+1. Download `Pnevma-Package-Manager-0.5.3-win-x64.zip`, right-click it, choose **Extract All…**, and pick a folder you
    keep. Don't run the app from inside the zip.
 2. Open the `Pnevma Package Manager` folder and run `Pnevma.PackageGenerator.exe`.
 
-There is nothing else to install: the app brings its own .NET and Windows App SDK.
+All three are the same app and use the same settings, logos and licence, so you can move from one to another. There is
+nothing else to install: the app brings its own .NET and Windows App SDK.
 
 ## Updates
 
 Click **Settings → Updates → Check for updates** to look for a newer version on this page. **Update now** downloads it,
-checks it against the release's `SHA256SUMS.txt`, puts it in place of your copy (the same exe, or the same folder) and
-restarts. Your boxes, logos, settings and licence stay as they are. The app doesn't look for updates by itself; only
-0.5.0 and 0.5.1 also do when they start. A copy in a folder that needs an administrator, such as Program Files, can't
-update itself; download the new version here instead.
+checks it against the release's `SHA256SUMS.txt`, puts it in place of your copy and restarts. For the installed app it runs
+the new Setup, so Windows asks for an administrator's approval. Your boxes, sheets, logos, settings and licence stay as they
+are. The app doesn't look for updates by itself; only 0.5.0 and 0.5.1 also do when they start. A single exe or a folder copy
+in a place that needs an administrator, such as Program Files, can't update itself; download the new version here instead.
 
 ## First start: accept the agreement, sign in and get a licence
 
@@ -57,8 +64,10 @@ update itself; download the new version here instead.
 Good to know:
 - A licence works on **one computer**. To move it to a new computer, write to us and we free the seat.
 - The app keeps working **offline for up to 7 days** after it last reached the licence server.
-- Your settings and logos are in `%LOCALAPPDATA%\Pnevma\PackageGenerator`. To remove the app, delete the exe (or the
-  extracted folder), and that folder too if you want your settings gone.
+- Your settings and logos are in `%LOCALAPPDATA%\Pnevma\PackageGenerator`. To remove the app, uninstall it, or delete the
+  exe or the extracted folder; delete that settings folder too if you want your settings gone.
+- **Import/Export → Backup…** saves your sheets, logos and settings in one file, for safety or for another computer. Your
+  licence is not in it.
 
 ## Buying a licence
 
@@ -71,7 +80,7 @@ form. In the app, **Settings → License → Order terms** opens them too.
 Compare the file's fingerprint with `SHA256SUMS.txt` in the release. In PowerShell, in the folder with the download:
 
 ```powershell
-Get-FileHash .\Pnevma-Package-Manager-0.5.2-win-x64.exe -Algorithm SHA256
+Get-FileHash .\Pnevma-Package-Manager-Setup-0.5.3.exe -Algorithm SHA256
 ```
 
 ## Support
@@ -94,24 +103,28 @@ see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 Το **Pnevma Package Manager** σχεδιάζει κουτιά με καπάκι και τα στέλνει κατευθείαν στο LightBurn, σε πραγματικό
 μέγεθος και σε έτοιμα layers.
 
-1. Κατεβάστε το `Pnevma-Package-Manager-0.5.2-win-x64.exe` από την
-   **[τελευταία έκδοση](https://github.com/pan7266/Pnevma-Package-Generator/releases/latest)**, μετακινήστε το σε έναν
-   φάκελο που κρατάτε και ανοίξτε το. Η πρώτη εκκίνηση αργεί λίγο. (Υπάρχει και zip: δεξί κλικ → **Εξαγωγή όλων…** και
-   ανοίξτε το `Pnevma.PackageGenerator.exe` από τον φάκελο.)
-2. Αν τα Windows δείξουν «Τα Windows προστάτευσαν τον υπολογιστή σας», πατήστε **Περισσότερες πληροφορίες** και μετά
-   **Εκτέλεση οπωσδήποτε**.
-3. Η πρώτη οθόνη είναι η Σύμβαση Άδειας Χρήσης Τελικού Χρήστη· το **Διαβάστε στα Ελληνικά** τη δείχνει στα Ελληνικά.
+1. Κατεβάστε το `Pnevma-Package-Manager-Setup-0.5.3.exe` από την
+   **[τελευταία έκδοση](https://github.com/pan7266/Pnevma-Package-Generator/releases/latest)** και ανοίξτε το. Η εφαρμογή
+   δεν έχει ακόμη ψηφιακή υπογραφή: αν τα Windows δείξουν «Τα Windows προστάτευσαν τον υπολογιστή σας», πατήστε
+   **Περισσότερες πληροφορίες** και μετά **Εκτέλεση οπωσδήποτε**, και εγκρίνετε την εγκατάσταση ως διαχειριστής.
+2. Διαλέξτε Ελληνικά, αποδεχθείτε τη σύμβαση και πατήστε **Εγκατάσταση**. Μετά θα βρείτε την εφαρμογή στο μενού Έναρξη.
+   (Χωρίς εγκατάσταση: το `Pnevma-Package-Manager-0.5.3-win-x64.exe` τρέχει από όποιον φάκελο το βάλετε. Υπάρχει και zip:
+   δεξί κλικ → **Εξαγωγή όλων…** και ανοίξτε το `Pnevma.PackageGenerator.exe` από τον φάκελο.)
+3. Η πρώτη οθόνη της εφαρμογής είναι η Σύμβαση Άδειας Χρήσης Τελικού Χρήστη· το **Διαβάστε στα Ελληνικά** τη δείχνει στα Ελληνικά.
    Τσεκάρετε **I have read and accept…** και πατήστε **Accept and continue**.
 4. Η επόμενη οθόνη είναι στα αγγλικά. Πατήστε **Continue with email** (ή **Create an account** την πρώτη φορά) και
    συνδεθείτε στον browser.
 5. Αν δεν έχετε ακόμη άδεια, στείλτε μας το μήνυμα από το **Contact us**. Περιέχει ήδη τον κωδικό του υπολογιστή σας.
-6. Όταν σας ενημερώσουμε, πατήστε **Try again**. Μετά, από **Settings → Language** επιλέξτε Ελληνικά.
+6. Όταν σας ενημερώσουμε, πατήστε **Try again**. Μετά, από **Settings → Display** επιλέξτε Ελληνικά.
 
 Για νεότερη έκδοση: **Ρυθμίσεις → Ενημερώσεις → Έλεγχος για ενημερώσεις** και μετά **Ενημέρωση τώρα**. Δεν χάνονται
-κουτιά, λογότυπα, ρυθμίσεις ή η άδεια. Με έκδοση παλαιότερη από την 0.5.0, κατεβάστε την τελευταία μία φορά· οι επόμενες
-εγκαθίστανται μέσα από την εφαρμογή. Η 0.5.2 μοιάζει και δουλεύει όπως το Pnevma Art Library: λογότυπα και υλικά στα
-αριστερά, όλο το μέγεθος του κουτιού σε ένα πεδίο, χρώματα από την **Προβολή** και νέες **Ρυθμίσεις**. Ελέγχει για
+κουτιά, φύλλα, λογότυπα, ρυθμίσεις ή η άδεια. Στην εγκατεστημένη εφαρμογή τα Windows ζητούν έγκριση διαχειριστή. Με έκδοση
+παλαιότερη από την 0.5.0, κατεβάστε την εγκατάσταση μία φορά· οι επόμενες εγκαθίστανται μέσα από την εφαρμογή. Ελέγχει για
 ενημερώσεις μόνο όταν το ζητήσετε.
+
+Νέα στην 0.5.3: εγκατάσταση, **Εισαγωγή/Εξαγωγή** (το κουτί σε SVG, AI ή DXF, αρχεία Illustrator ως λογότυπα, και αντίγραφο
+ασφαλείας για φύλλα, λογότυπα και ρυθμίσεις) και απλούστερες **Ρυθμίσεις**. Για απεγκατάσταση: **Ρυθμίσεις των Windows →
+Εφαρμογές**· οι ρυθμίσεις, τα λογότυπα και η άδειά σας μένουν.
 
 Μία άδεια = ένας υπολογιστής. Οι όροι χρήσης και η ενημέρωση για τα προσωπικά δεδομένα βρίσκονται στο
 [LICENSE.txt](LICENSE.txt) και οι όροι αγοράς στο [ORDER-TERMS.txt](ORDER-TERMS.txt). Πνευματικού Αναστασία (Pnevma),
