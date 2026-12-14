@@ -12,15 +12,15 @@ own layers. Put a logo or a repeating pattern on the lid, and see how many boxes
 
 **[Latest release](https://github.com/pan7266/Pnevma-Package-Generator/releases/latest)**
 
-In **0.9.2**, click any heading on the left to fold or expand that section. The app remembers your choices.
+Click any heading on the left to fold or expand that section. The app remembers your choices.
 Use **View → Details beside the preview** to make more room for the drawing. The **LightBurn**, **License**,
-**Updates** and **About** pages have been redesigned. **Settings → MCP** adds optional access for AI clients.
+**Updates** and **About** pages are in Settings. **Settings → MCP** provides optional access for AI clients.
 
 ## Install
 
 **Setup (simplest)**
 
-1. Download [Pnevma-Package-Manager-Setup-0.9.2.exe](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.2/Pnevma-Package-Manager-Setup-0.9.2.exe) and [check the download](#check-the-download-optional).
+1. Download [Pnevma-Package-Manager-Setup-0.9.9.exe](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.9/Pnevma-Package-Manager-Setup-0.9.9.exe) and [check the download](#check-the-download-optional).
 2. Open Setup. Windows asks for administrator approval and may show **Unknown publisher** because this release is unsigned.
 3. Choose English or Greek, accept the agreement and click **Install**. The app is in the Start menu afterwards.
 
@@ -28,13 +28,13 @@ To remove it: **Windows Settings → Apps → Pnevma Package Manager → Uninsta
 
 **Or without installing: the single exe**
 
-1. Download [Pnevma-Package-Manager-0.9.2-win-x64.exe](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.2/Pnevma-Package-Manager-0.9.2-win-x64.exe).
+1. Download [Pnevma-Package-Manager-0.9.9-win-x64.exe](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.9/Pnevma-Package-Manager-0.9.9-win-x64.exe).
 2. Move it to a folder you keep, such as `Documents`, and run it. The first start takes a little longer, because it
    unpacks itself.
 
 **Or the zip**
 
-1. Download [Pnevma-Package-Manager-0.9.2-win-x64.zip](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.2/Pnevma-Package-Manager-0.9.2-win-x64.zip), right-click it, choose **Extract All…**, and pick a folder you
+1. Download [Pnevma-Package-Manager-0.9.9-win-x64.zip](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.9/Pnevma-Package-Manager-0.9.9-win-x64.zip), right-click it, choose **Extract All…**, and pick a folder you
    keep. Don't run the app from inside the zip.
 2. Open the `Pnevma Package Manager` folder and run `Pnevma.PackageGenerator.exe`.
 
@@ -97,7 +97,7 @@ form. In the app, open **Settings → About → Terms of service**. If checkout 
 Compare the file's fingerprint with `SHA256SUMS.txt` in the release. In PowerShell, in the folder with the download:
 
 ```powershell
-Get-FileHash .\Pnevma-Package-Manager-Setup-0.9.2.exe -Algorithm SHA256
+Get-FileHash .\Pnevma-Package-Manager-Setup-0.9.9.exe -Algorithm SHA256
 ```
 
 ## Support
@@ -120,12 +120,12 @@ see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 Το **Pnevma Package Manager** σχεδιάζει κουτιά με καπάκι και τα στέλνει κατευθείαν στο LightBurn, σε πραγματικό
 μέγεθος και σε έτοιμα layers.
 
-1. Κατεβάστε το `Pnevma-Package-Manager-Setup-0.9.2.exe` από την
+1. Κατεβάστε το `Pnevma-Package-Manager-Setup-0.9.9.exe` από την
    **[τελευταία έκδοση](https://github.com/pan7266/Pnevma-Package-Generator/releases/latest)** και ελέγξτε το με το
    `SHA256SUMS.txt`. Όταν ανοίξετε το αρχείο, τα Windows ζητούν έγκριση διαχειριστή και ενδέχεται να εμφανίσουν
    «Άγνωστος εκδότης», επειδή η εφαρμογή δεν έχει ακόμη ψηφιακή υπογραφή.
 2. Διαλέξτε Ελληνικά, αποδεχθείτε τη σύμβαση και πατήστε **Εγκατάσταση**. Μετά θα βρείτε την εφαρμογή στο μενού Έναρξη.
-   (Χωρίς εγκατάσταση, το `Pnevma-Package-Manager-0.9.2-win-x64.exe` τρέχει από όποιον φάκελο το βάλετε. Για το ZIP κάντε
+   (Χωρίς εγκατάσταση, το `Pnevma-Package-Manager-0.9.9-win-x64.exe` τρέχει από όποιον φάκελο το βάλετε. Για το ZIP κάντε
    δεξί κλικ → **Εξαγωγή όλων…** και ανοίξτε το `Pnevma.PackageGenerator.exe` από τον φάκελο.)
 3. Η πρώτη οθόνη της εφαρμογής είναι η Σύμβαση Άδειας Χρήσης Τελικού Χρήστη· το **Διαβάστε στα Ελληνικά** τη δείχνει στα Ελληνικά.
    Τσεκάρετε **I have read and accept…** και πατήστε **Accept and continue**.
@@ -139,8 +139,8 @@ see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 παλαιότερη από την 0.5.0, κατεβάστε την εγκατάσταση μία φορά· οι επόμενες εγκαθίστανται μέσα από την εφαρμογή. Ελέγχει για
 ενημερώσεις μόνο όταν το ζητήσετε.
 
-Στην **0.9.2** πατήστε τον τίτλο κάθε ενότητας στα αριστερά για να την ανοίξετε ή να την κλείσετε.
-Η εφαρμογή θυμάται τις επιλογές σας. Οι σελίδες **LightBurn**, **Άδεια**, **Ενημερώσεις** και **Σχετικά** ανανεώθηκαν.
+Πατήστε τον τίτλο κάθε ενότητας στα αριστερά για να την ανοίξετε ή να την κλείσετε.
+Η εφαρμογή θυμάται τις επιλογές σας. Στις Ρυθμίσεις θα βρείτε τις σελίδες **LightBurn**, **Άδεια**, **Ενημερώσεις** και **Σχετικά**.
 
 Στην **Εισαγωγή/Εξαγωγή** μπορείτε να εξαγάγετε το σχέδιο σε SVG, AI ή DXF και να αποθηκεύσετε αντίγραφο ασφαλείας.
 Η **Εισαγωγή** επαναφέρει μόνο αντίγραφα ασφαλείας. Για λογότυπα ή μοτίβα επιλέξτε **Στο καπάκι → Διαχείριση… → Προσθήκη αρχείου…**.
