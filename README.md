@@ -12,30 +12,29 @@ own layers. Put a logo or a repeating pattern on the lid, and see how many boxes
 
 **[Latest release](https://github.com/pan7266/Pnevma-Package-Generator/releases/latest)**
 
-Version 0.5.3 comes with an installer, **Import/Export** (the box as SVG, AI or DXF, Illustrator files as logos, and a backup of
-your sheets, logos and settings) and simpler Settings. With 0.5.0 or later, **Settings → Updates → Update now** installs it;
-with an older version, download Setup once and later versions install from inside the app.
+In **0.9.2**, click any heading on the left to fold or expand that section. The app remembers your choices.
+Use **View → Details beside the preview** to make more room for the drawing. The **LightBurn**, **License**,
+**Updates** and **About** pages have been redesigned. **Settings → MCP** adds optional access for AI clients.
 
 ## Install
 
 **Setup (simplest)**
 
-1. Download `Pnevma-Package-Manager-Setup-0.5.3.exe` from the release and open it.
-2. The app is not code-signed yet, so Windows may say **"Windows protected your PC"**. Click **More info**, then
-   **Run anyway**. Windows then asks for an administrator's approval and names an unknown publisher.
+1. Download [Pnevma-Package-Manager-Setup-0.9.2.exe](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.2/Pnevma-Package-Manager-Setup-0.9.2.exe) and [check the download](#check-the-download-optional).
+2. Open Setup. Windows asks for administrator approval and may show **Unknown publisher** because this release is unsigned.
 3. Choose English or Greek, accept the agreement and click **Install**. The app is in the Start menu afterwards.
 
 To remove it: **Windows Settings → Apps → Pnevma Package Manager → Uninstall**. Your settings, logos and licence stay.
 
 **Or without installing: the single exe**
 
-1. Download `Pnevma-Package-Manager-0.5.3-win-x64.exe`.
+1. Download [Pnevma-Package-Manager-0.9.2-win-x64.exe](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.2/Pnevma-Package-Manager-0.9.2-win-x64.exe).
 2. Move it to a folder you keep, such as `Documents`, and run it. The first start takes a little longer, because it
    unpacks itself.
 
 **Or the zip**
 
-1. Download `Pnevma-Package-Manager-0.5.3-win-x64.zip`, right-click it, choose **Extract All…**, and pick a folder you
+1. Download [Pnevma-Package-Manager-0.9.2-win-x64.zip](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.2/Pnevma-Package-Manager-0.9.2-win-x64.zip), right-click it, choose **Extract All…**, and pick a folder you
    keep. Don't run the app from inside the zip.
 2. Open the `Pnevma Package Manager` folder and run `Pnevma.PackageGenerator.exe`.
 
@@ -66,21 +65,39 @@ Good to know:
 - The app keeps working **offline for up to 7 days** after it last reached the licence server.
 - Your settings and logos are in `%LOCALAPPDATA%\Pnevma\PackageGenerator`. To remove the app, uninstall it, or delete the
   exe or the extracted folder; delete that settings folder too if you want your settings gone.
-- **Import/Export → Backup…** saves your sheets, logos and settings in one file, for safety or for another computer. Your
-  licence is not in it.
+
+## Backups, drawings and logos
+
+Open **Import/Export** in the bottom bar. Under **Export**, choose **Backup…** to save your sheets, logos and settings,
+or choose **SVG**, **AI** or **DXF** to export the drawing at its actual size. DXF contains lines only.
+Under **Import**, **Backup…** restores the parts you select. Sign-in, licence, LightBurn pairing and MCP connections
+stay out of the backup.
+
+To add artwork, choose **Logo** or **Pattern** under **On the lid**, then **Manage… → Add file…**.
+
+## Connect an AI client
+
+AI access is off by default. In **Settings → MCP**, name a connection and choose the fields the client can read
+and edit. Prices and costs can only be read. Enable the connection, choose **Codex**, **Claude Code** or **MCP JSON**,
+then select **Save and copy setup** and follow the instructions on the page.
+
+Keep the copied setup private. It contains a credential. Your AI client may share the fields you allow with its
+provider. Keep Package Manager open while using the connection. You can revoke one connection or choose **Turn off all**.
+The client cannot send a drawing to LightBurn or export files.
 
 ## Buying a licence
 
 Paid licences are sold under the [Order Terms](ORDER-TERMS.txt), in English and Greek: how to order, prices and
 payment, delivery, no automatic renewal, and the 14-day right of withdrawal for consumers, with a model withdrawal
-form. In the app, **Settings → License → Order terms** opens them too.
+form. In the app, open **Settings → About → Terms of service**. If checkout is unavailable, use
+**Settings → License → Manage license → Request access**.
 
 ## Check the download (optional)
 
 Compare the file's fingerprint with `SHA256SUMS.txt` in the release. In PowerShell, in the folder with the download:
 
 ```powershell
-Get-FileHash .\Pnevma-Package-Manager-Setup-0.5.3.exe -Algorithm SHA256
+Get-FileHash .\Pnevma-Package-Manager-Setup-0.9.2.exe -Algorithm SHA256
 ```
 
 ## Support
@@ -103,12 +120,12 @@ see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 Το **Pnevma Package Manager** σχεδιάζει κουτιά με καπάκι και τα στέλνει κατευθείαν στο LightBurn, σε πραγματικό
 μέγεθος και σε έτοιμα layers.
 
-1. Κατεβάστε το `Pnevma-Package-Manager-Setup-0.5.3.exe` από την
-   **[τελευταία έκδοση](https://github.com/pan7266/Pnevma-Package-Generator/releases/latest)** και ανοίξτε το. Η εφαρμογή
-   δεν έχει ακόμη ψηφιακή υπογραφή: αν τα Windows δείξουν «Τα Windows προστάτευσαν τον υπολογιστή σας», πατήστε
-   **Περισσότερες πληροφορίες** και μετά **Εκτέλεση οπωσδήποτε**, και εγκρίνετε την εγκατάσταση ως διαχειριστής.
+1. Κατεβάστε το `Pnevma-Package-Manager-Setup-0.9.2.exe` από την
+   **[τελευταία έκδοση](https://github.com/pan7266/Pnevma-Package-Generator/releases/latest)** και ελέγξτε το με το
+   `SHA256SUMS.txt`. Όταν ανοίξετε το αρχείο, τα Windows ζητούν έγκριση διαχειριστή και ενδέχεται να εμφανίσουν
+   «Άγνωστος εκδότης», επειδή η εφαρμογή δεν έχει ακόμη ψηφιακή υπογραφή.
 2. Διαλέξτε Ελληνικά, αποδεχθείτε τη σύμβαση και πατήστε **Εγκατάσταση**. Μετά θα βρείτε την εφαρμογή στο μενού Έναρξη.
-   (Χωρίς εγκατάσταση: το `Pnevma-Package-Manager-0.5.3-win-x64.exe` τρέχει από όποιον φάκελο το βάλετε. Υπάρχει και zip:
+   (Χωρίς εγκατάσταση, το `Pnevma-Package-Manager-0.9.2-win-x64.exe` τρέχει από όποιον φάκελο το βάλετε. Για το ZIP κάντε
    δεξί κλικ → **Εξαγωγή όλων…** και ανοίξτε το `Pnevma.PackageGenerator.exe` από τον φάκελο.)
 3. Η πρώτη οθόνη της εφαρμογής είναι η Σύμβαση Άδειας Χρήσης Τελικού Χρήστη· το **Διαβάστε στα Ελληνικά** τη δείχνει στα Ελληνικά.
    Τσεκάρετε **I have read and accept…** και πατήστε **Accept and continue**.
@@ -122,9 +139,17 @@ see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 παλαιότερη από την 0.5.0, κατεβάστε την εγκατάσταση μία φορά· οι επόμενες εγκαθίστανται μέσα από την εφαρμογή. Ελέγχει για
 ενημερώσεις μόνο όταν το ζητήσετε.
 
-Νέα στην 0.5.3: εγκατάσταση, **Εισαγωγή/Εξαγωγή** (το κουτί σε SVG, AI ή DXF, αρχεία Illustrator ως λογότυπα, και αντίγραφο
-ασφαλείας για φύλλα, λογότυπα και ρυθμίσεις) και απλούστερες **Ρυθμίσεις**. Για απεγκατάσταση: **Ρυθμίσεις των Windows →
-Εφαρμογές**· οι ρυθμίσεις, τα λογότυπα και η άδειά σας μένουν.
+Στην **0.9.2** πατήστε τον τίτλο κάθε ενότητας στα αριστερά για να την ανοίξετε ή να την κλείσετε.
+Η εφαρμογή θυμάται τις επιλογές σας. Οι σελίδες **LightBurn**, **Άδεια**, **Ενημερώσεις** και **Σχετικά** ανανεώθηκαν.
+
+Στην **Εισαγωγή/Εξαγωγή** μπορείτε να εξαγάγετε το σχέδιο σε SVG, AI ή DXF και να αποθηκεύσετε αντίγραφο ασφαλείας.
+Η **Εισαγωγή** επαναφέρει μόνο αντίγραφα ασφαλείας. Για λογότυπα ή μοτίβα επιλέξτε **Στο καπάκι → Διαχείριση… → Προσθήκη αρχείου…**.
+
+Η πρόσβαση AI είναι αρχικά απενεργοποιημένη. Στις **Ρυθμίσεις → MCP** επιλέγετε ποια πεδία μπορεί να διαβάζει και
+να αλλάζει κάθε εφαρμογή AI. Η εφαρμογή AI μπορεί να διαβιβάσει τα επιλεγμένα στοιχεία στον πάροχό της.
+Κρατήστε ιδιωτικά τα στοιχεία σύνδεσης που αντιγράφετε. Μπορείτε να ανακαλέσετε την πρόσβαση ανά πάσα στιγμή.
+
+Για απεγκατάσταση ανοίξτε **Ρυθμίσεις των Windows → Εφαρμογές**. Οι ρυθμίσεις, τα λογότυπα και η άδειά σας μένουν.
 
 Μία άδεια = ένας υπολογιστής. Οι όροι χρήσης και η ενημέρωση για τα προσωπικά δεδομένα βρίσκονται στο
 [LICENSE.txt](LICENSE.txt) και οι όροι αγοράς στο [ORDER-TERMS.txt](ORDER-TERMS.txt). Πνευματικού Αναστασία (Pnevma),

@@ -4,7 +4,7 @@ THIRD-PARTY SOFTWARE NOTICES
 Pnevma Package Manager includes the third-party components listed below.
 Each component is licensed under its own terms, which are given or referred
 to here. The notice files that Microsoft supplies with its
-components are installed, unchanged, in the "Legal\Third-party" folder next
+components, and the licenses of the MCP components, are installed in the "Legal\Third-party" folder next
 to the program. Nothing in the Pnevma End User License Agreement limits the
 rights that these licenses give you for their components.
 
@@ -50,6 +50,17 @@ COMPONENTS
    https://creativecommons.org/licenses/by/4.0/. Used unchanged, except for
    its size and colour.
 
+9. MCP C# SDK (ModelContextProtocol.Core 2.4.1)
+   Copyright Model Context Protocol a Series of LF Projects, LLC. Apache
+   License 2.0, with earlier contributions under the MIT License.
+   File: MCP-LICENSES.txt
+
+10. Microsoft.Extensions.AI.Abstractions 10.11.0,
+    Microsoft.Extensions.Logging.Abstractions 10.0.14 and
+    Microsoft.Extensions.DependencyInjection.Abstractions 10.0.14
+    Copyright (c) .NET Foundation and Contributors. MIT License (text below).
+    File: MCP-LICENSES.txt
+
 
 TRADEMARKS
 
@@ -63,7 +74,7 @@ not endorse Pnevma Package Manager.
 
 MIT LICENSE
 
-Applies to components 1, 5, 6 and 7, with the copyright line given above for
+Applies to components 1, 5, 6, 7 and 10, with the copyright line given above for
 each component.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
