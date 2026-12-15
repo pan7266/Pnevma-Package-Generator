@@ -20,7 +20,7 @@ Use **View → Details beside the preview** to make more room for the drawing. T
 
 **Setup (simplest)**
 
-1. Download [Pnevma-Package-Manager-Setup-0.9.11.exe](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.11/Pnevma-Package-Manager-Setup-0.9.11.exe) and [check the download](#check-the-download-optional).
+1. Download [Pnevma-Package-Manager-Setup-0.9.12.exe](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.12/Pnevma-Package-Manager-Setup-0.9.12.exe) and [check the download](#check-the-download-optional).
 2. Open Setup. Windows asks for administrator approval and may show **Unknown publisher** because this release is unsigned.
 3. Choose English or Greek, accept the agreement and click **Install**. The app is in the Start menu afterwards.
 
@@ -28,13 +28,13 @@ To remove it: **Windows Settings → Apps → Pnevma Package Manager → Uninsta
 
 **Or without installing: the single exe**
 
-1. Download [Pnevma-Package-Manager-0.9.11-win-x64.exe](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.11/Pnevma-Package-Manager-0.9.11-win-x64.exe).
+1. Download [Pnevma-Package-Manager-0.9.12-win-x64.exe](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.12/Pnevma-Package-Manager-0.9.12-win-x64.exe).
 2. Move it to a folder you keep, such as `Documents`, and run it. The first start takes a little longer, because it
    unpacks itself.
 
 **Or the zip**
 
-1. Download [Pnevma-Package-Manager-0.9.11-win-x64.zip](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.11/Pnevma-Package-Manager-0.9.11-win-x64.zip), right-click it, choose **Extract All…**, and pick a folder you
+1. Download [Pnevma-Package-Manager-0.9.12-win-x64.zip](https://github.com/pan7266/Pnevma-Package-Generator/releases/download/v0.9.12/Pnevma-Package-Manager-0.9.12-win-x64.zip), right-click it, choose **Extract All…**, and pick a folder you
    keep. Don't run the app from inside the zip.
 2. Open the `Pnevma Package Manager` folder and run `Pnevma.PackageGenerator.exe`.
 
@@ -95,7 +95,7 @@ Open **Settings → License → Manage license** to see the future price that ap
 Compare the file's fingerprint with `SHA256SUMS.txt` in the release. In PowerShell, in the folder with the download:
 
 ```powershell
-Get-FileHash .\Pnevma-Package-Manager-Setup-0.9.11.exe -Algorithm SHA256
+Get-FileHash .\Pnevma-Package-Manager-Setup-0.9.12.exe -Algorithm SHA256
 ```
 
 ## Support
@@ -118,12 +118,12 @@ see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 Το **Pnevma Package Manager** σχεδιάζει κουτιά με καπάκι και τα στέλνει κατευθείαν στο LightBurn, σε πραγματικό
 μέγεθος και σε έτοιμα layers.
 
-1. Κατεβάστε το `Pnevma-Package-Manager-Setup-0.9.11.exe` από την
+1. Κατεβάστε το `Pnevma-Package-Manager-Setup-0.9.12.exe` από την
    **[τελευταία έκδοση](https://github.com/pan7266/Pnevma-Package-Generator/releases/latest)** και ελέγξτε το με το
    `SHA256SUMS.txt`. Όταν ανοίξετε το αρχείο, τα Windows ζητούν έγκριση διαχειριστή και ενδέχεται να εμφανίσουν
    «Άγνωστος εκδότης», επειδή η εφαρμογή δεν έχει ακόμη ψηφιακή υπογραφή.
 2. Διαλέξτε Ελληνικά, αποδεχθείτε τη σύμβαση και πατήστε **Εγκατάσταση**. Μετά θα βρείτε την εφαρμογή στο μενού Έναρξη.
-   (Χωρίς εγκατάσταση, το `Pnevma-Package-Manager-0.9.11-win-x64.exe` τρέχει από όποιον φάκελο το βάλετε. Για το ZIP κάντε
+   (Χωρίς εγκατάσταση, το `Pnevma-Package-Manager-0.9.12-win-x64.exe` τρέχει από όποιον φάκελο το βάλετε. Για το ZIP κάντε
    δεξί κλικ → **Εξαγωγή όλων…** και ανοίξτε το `Pnevma.PackageGenerator.exe` από τον φάκελο.)
 3. Η πρώτη οθόνη της εφαρμογής είναι η Σύμβαση Άδειας Χρήσης Τελικού Χρήστη· το **Διαβάστε στα Ελληνικά** τη δείχνει στα Ελληνικά.
    Τσεκάρετε **I have read and accept…** και πατήστε **Accept and continue**.
